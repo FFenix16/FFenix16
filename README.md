@@ -3,13 +3,12 @@
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=FF7AA2&center=true&vCenter=true&width=560&lines=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF!+I'm+Faisal+aka+Phoenix+%F0%9F%94%A5;LLMs+%E2%80%A2+Computer+Vision+%E2%80%A2+.NET+Backends;Game+Dev+%E2%80%A2+Art+%E2%80%A2+Jets+%E2%9C%88%EF%B8%8F;Rising+from+every+bug+%F0%9F%8C%B8" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=FF7AA2&center=true&vCenter=true&width=560&lines=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF!+I'm+Faisal+aka+Phoenix+%F0%9F%94%A5;LLMs+%E2%80%A2+Computer+Vision+%E2%80%A2+.NET+Backends;Game+Dev+%E2%80%A2+Art+%E2%80%A2+Fighter+Jets+%E2%9C%88%EF%B8%8F;Rising+from+every+bug+%F0%9F%8C%B8" />
 </p>
 
 <p align="center">
 <a href="https://linkedin.com/in/ophoenix"><img src="https://img.shields.io/badge/-LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=ff7aa2"/></a>
 <a href="https://ffenix16.github.io/Portfolio"><img src="https://img.shields.io/badge/-Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=ff8c42"/></a>
-<a href="mailto:faisal.falah2017@gmail.com"><img src="https://img.shields.io/badge/-Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=ff7aa2"/></a>
 <img src="https://komarev.com/ghpvc/?username=FFenix16&label=views&color=c2185b&style=for-the-badge"/>
 </p>
 
@@ -21,11 +20,10 @@
 |:-:|---|
 | 🎓 | **B.Sc. Software Engineering** · University of Hail |
 | 🤖 | **Focus:** AI integration & machine learning |
-| 📍 | Hail, Saudi Arabia 🇸🇦 · open to relocation |
 | 🔨 | **Building:** LLM tools & computer-vision models |
 | 🌱 | **Learning:** MLOps · Docker · CI/CD · AWS |
 | 📜 | **In progress:** AWS SAA · PMI CAPM |
-| 🎮 | **Hobbies:** Game dev · Art · Gaming · DevOps · Jets ✈️ |
+| 🎮 | **Hobbies:** Game dev · Art · Gaming · DevOps · Fighter jets ✈️ |
 | 🗣️ | Arabic · English · 日本語 (勉強中) |
 
 ---
@@ -64,7 +62,7 @@
 ## 📊 Stats · 戦闘力
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=FFenix16&theme=radical&hide_border=true&background=0d1117&ring=ff8c42&fire=ff7aa2&currStreakLabel=ff8c42" />
+<img src="https://streak-stats.demolab.com?user=FFenix16&theme=radical&hide_border=true&background=0d1117&ring=ff8c42&fire=ff7aa2&currStreakLabel=ff8c42&mode=daily" />
 </p>
 
 <p align="center">
