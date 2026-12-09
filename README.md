@@ -16,6 +16,10 @@
 
 ## 🌸 About me · 自己紹介
 
+<table>
+<tr>
+<td valign="middle">
+
 | 🔥 | **Faisal · aka Phoenix** |
 |:-:|---|
 | 🎓 | **B.Sc. Software Engineering** · University of Hail |
@@ -25,6 +29,13 @@
 | 📜 | **In progress:** AWS SAA · PMI CAPM |
 | 🎮 | **Hobbies:** Game dev · Art · Gaming · DevOps · Fighter jets ✈️ |
 | 🗣️ | Arabic · English · 日本語 (勉強中) |
+
+</td>
+<td width="34%" align="center" valign="middle">
+<img src="./assets/smile.webp" width="220" alt="Shinobu smile"/>
+</td>
+</tr>
+</table>
 
 ---
 
