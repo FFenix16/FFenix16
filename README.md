@@ -1,15 +1,15 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,40:4a0e2b,75:c2185b,100:ff8c42&text=PHOENIX&fontColor=ffe9d6&fontSize=80&fontAlignY=38&animation=fadeIn&desc=%E4%B8%8D%E6%AD%BB%E9%B3%A5%20%E3%83%BB%20AI%20and%20ML%20Software%20Engineer&descAlignY=60&descSize=18" width="100%"/>
+<img src="./assets/header.webp" width="100%" alt="Wisteria header"/>
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=FF7AA2&center=true&vCenter=true&width=560&lines=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF!+I'm+Faisal+aka+Phoenix+%F0%9F%94%A5;LLMs+%E2%80%A2+Computer+Vision+%E2%80%A2+.NET+Backends;Game+Dev+%E2%80%A2+Art+%E2%80%A2+Fighter+Jets+%E2%9C%88%EF%B8%8F;Rising+from+every+bug+%F0%9F%8C%B8" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=C9A7FF&center=true&vCenter=true&width=560&lines=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF!+I'm+Faisal+aka+Phoenix+%F0%9F%94%A5;LLMs+%E2%80%A2+Computer+Vision+%E2%80%A2+.NET+Backends;Game+Dev+%E2%80%A2+Art+%E2%80%A2+Fighter+Jets+%E2%9C%88%EF%B8%8F;Rising+from+every+bug+%F0%9F%8C%B8" />
 </p>
 
 <p align="center">
-<a href="https://linkedin.com/in/ophoenix"><img src="https://img.shields.io/badge/-LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=ff7aa2"/></a>
-<a href="https://ffenix16.github.io/Portfolio"><img src="https://img.shields.io/badge/-Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=ff8c42"/></a>
-<img src="https://komarev.com/ghpvc/?username=FFenix16&label=views&color=c2185b&style=for-the-badge"/>
+<a href="https://linkedin.com/in/ophoenix"><img src="https://img.shields.io/badge/-LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=c9a7ff"/></a>
+<a href="https://ffenix16.github.io/Portfolio"><img src="https://img.shields.io/badge/-Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=9d7bff"/></a>
+<img src="https://komarev.com/ghpvc/?username=FFenix16&label=views&color=7b5cd6&style=for-the-badge"/>
 </p>
 
 ---
@@ -38,12 +38,12 @@
 <p align="center">
 <img src="https://img.shields.io/badge/OpenAI-0d1117?style=flat-square&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/ElevenLabs-0d1117?style=flat-square&logo=elevenlabs&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLOv7-0d1117?style=flat-square&logo=yolo&logoColor=ff8c42"/>
-<img src="https://img.shields.io/badge/Roboflow-0d1117?style=flat-square&logo=roboflow&logoColor=ff7aa2"/>
-<img src="https://img.shields.io/badge/ASP.NET_Core-0d1117?style=flat-square&logo=dotnet&logoColor=ff8c42"/>
-<img src="https://img.shields.io/badge/JWT-0d1117?style=flat-square&logo=jsonwebtokens&logoColor=ff7aa2"/>
-<img src="https://img.shields.io/badge/Power_BI-0d1117?style=flat-square&logo=powerbi&logoColor=ff8c42"/>
-<img src="https://img.shields.io/badge/Jira-0d1117?style=flat-square&logo=jira&logoColor=ff7aa2"/>
+<img src="https://img.shields.io/badge/YOLOv7-0d1117?style=flat-square&logo=yolo&logoColor=9d7bff"/>
+<img src="https://img.shields.io/badge/Roboflow-0d1117?style=flat-square&logo=roboflow&logoColor=c9a7ff"/>
+<img src="https://img.shields.io/badge/ASP.NET_Core-0d1117?style=flat-square&logo=dotnet&logoColor=9d7bff"/>
+<img src="https://img.shields.io/badge/JWT-0d1117?style=flat-square&logo=jsonwebtokens&logoColor=c9a7ff"/>
+<img src="https://img.shields.io/badge/Power_BI-0d1117?style=flat-square&logo=powerbi&logoColor=9d7bff"/>
+<img src="https://img.shields.io/badge/Jira-0d1117?style=flat-square&logo=jira&logoColor=c9a7ff"/>
 </p>
 
 ---
@@ -62,7 +62,7 @@
 ## 📊 Stats · 戦闘力
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=FFenix16&theme=radical&hide_border=true&background=0d1117&ring=ff8c42&fire=ff7aa2&currStreakLabel=ff8c42&mode=daily" />
+<img src="https://streak-stats.demolab.com?user=FFenix16&theme=radical&hide_border=true&background=0d1117&ring=9d7bff&fire=c9a7ff&currStreakLabel=9d7bff&currStreakNum=efe6ff&sideNums=c9a7ff&sideLabels=c9a7ff&dates=8b7fb0&mode=daily" />
 </p>
 
 <p align="center">
@@ -70,5 +70,5 @@
 </p>
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:ff8c42,50:c2185b,100:0d1117" width="100%"/>
+<img src="./assets/footer.webp" width="100%" alt="Wisteria footer"/>
 </p>
